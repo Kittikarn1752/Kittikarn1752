@@ -43,15 +43,15 @@ Student learning to code by building games and websites, now digging into AI and
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/telemetry-mobile.svg">
-  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 46 contributions in the last year, 38 commits in the last year, 4 issues, 4 public repos, 2 days longest streak. Synced 2026-11-28 11:50 UTC.">
+  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 110 contributions in the last year, 101 commits in the last year, 4 issues, 5 public repos, 1 day current streak, 5 days longest streak. Synced 2026-11-29 11:58 UTC.">
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg">
-  <img src="assets/stats/languages.svg" width="100%" alt="Language orbits: JavaScript 66.6%, TypeScript 17.1%, CSS 7.4%, GLSL 5.3%, HTML 3.6%">
+  <img src="assets/stats/languages.svg" width="100%" alt="Language orbits: TypeScript 65.8%, JavaScript 24.4%, CSS 4.0%, PLpgSQL 2.5%, GLSL 1.8%, HTML 1.4%">
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/galaxy/galaxy-mobile.svg">
-  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 46 contributions in the last year · longest streak 2 days">
+  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 110 contributions in the last year · longest streak 5 days">
 </picture></p>
 
 <picture>
@@ -79,8 +79,18 @@ Student learning to code by building games and websites, now digging into AI and
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Kittikarn1752/Kittikarn1752.github.io"><img src="assets/missions/m1.svg" width="270" alt="Kittikarn1752.github.io — Event Horizon: Kittikarn's WebGL companion site"></a>
+  <a href="https://github.com/Kittikarn1752/fitness-ai"><img src="assets/missions/m1.svg" width="270" alt="fitness-ai — Thai-first beginner fitness web app (demo)"></a>
+  <a href="https://github.com/Kittikarn1752/Kittikarn1752.github.io"><img src="assets/missions/m2.svg" width="270" alt="Kittikarn1752.github.io — Event Horizon: Kittikarn's WebGL companion site"></a>
 </p>
+
+<details>
+<summary><b>Ship's log</b> · recent transmissions</summary>
+
+<!-- LOG:START -->
+- 2026-11-24 · [Made the repository public](https://github.com/Kittikarn1752/fitness-ai) · Kittikarn1752/fitness-ai
+<!-- LOG:END -->
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ui/h-contact-dark.svg">
