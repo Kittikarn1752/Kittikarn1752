@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:58:58Z",
+  "generatedAt": "2026-11-30T13:45:28Z",
   "user": {
     "login": "Kittikarn1752",
     "name": "Kittikarn",
@@ -14,7 +14,7 @@
     "issues": 4
   },
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 5
   },
   "languages": [
@@ -1879,22 +1879,27 @@
       "date": "2026-11-29",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0,
+      "level": 0
     }
   ],
   "topRepos": [
-    {
-      "name": "Kittikarn1752/fitness-ai",
-      "description": "Thai-first beginner fitness web app (demo)",
-      "stars": 0,
-      "language": "TypeScript",
-      "url": "https://github.com/Kittikarn1752/fitness-ai"
-    },
     {
       "name": "Kittikarn1752/Kittikarn1752",
       "description": "Kittikarn's Event Horizon profile",
       "stars": 0,
       "language": "JavaScript",
       "url": "https://github.com/Kittikarn1752/Kittikarn1752"
+    },
+    {
+      "name": "Kittikarn1752/fitness-ai",
+      "description": "Thai-first beginner fitness web app (demo)",
+      "stars": 0,
+      "language": "TypeScript",
+      "url": "https://github.com/Kittikarn1752/fitness-ai"
     },
     {
       "name": "Kittikarn1752/Kittikarn1752.github.io",
