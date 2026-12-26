@@ -43,7 +43,7 @@ Student learning to code by building games and websites, now digging into AI and
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/telemetry-mobile.svg">
-  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 102 contributions in the last year, 94 commits in the last year, 4 issues, 5 public repos, 5 days longest streak. Synced 2026-12-25 10:38 UTC.">
+  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 107 contributions in the last year, 98 commits in the last year, 4 issues, 6 public repos, 1 day current streak, 5 days longest streak. Synced 2026-12-26 10:04 UTC.">
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg">
@@ -51,7 +51,7 @@ Student learning to code by building games and websites, now digging into AI and
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/galaxy/galaxy-mobile.svg">
-  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 102 contributions in the last year · longest streak 5 days">
+  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 107 contributions in the last year · longest streak 5 days">
 </picture></p>
 
 <picture>
@@ -79,8 +79,9 @@ Student learning to code by building games and websites, now digging into AI and
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Kittikarn1752/fitness-ai"><img src="assets/missions/m1.svg" width="270" alt="fitness-ai — Thai-first beginner fitness web app (demo)"></a>
-  <a href="https://github.com/Kittikarn1752/Kittikarn1752.github.io"><img src="assets/missions/m2.svg" width="270" alt="Kittikarn1752.github.io — Event Horizon: Kittikarn's WebGL companion site"></a>
+  <a href="https://github.com/Kittikarn1752/rivetfolk-media"><img src="assets/missions/m1.svg" width="270" alt="rivetfolk-media — Pictures for the page of the Minecraft mod Rivetfolk"></a>
+  <a href="https://github.com/Kittikarn1752/fitness-ai"><img src="assets/missions/m2.svg" width="270" alt="fitness-ai — Thai-first beginner fitness web app (demo)"></a>
+  <a href="https://github.com/Kittikarn1752/Kittikarn1752.github.io"><img src="assets/missions/m3.svg" width="270" alt="Kittikarn1752.github.io — Event Horizon: Kittikarn's WebGL companion site"></a>
 </p>
 
 <details>
