@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:04:52Z",
+  "generatedAt": "2026-12-27T10:20:54Z",
   "user": {
     "login": "Kittikarn1752",
     "name": "Kittikarn",
@@ -55,41 +55,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1909,22 +1874,27 @@
       "date": "2026-12-26",
       "count": 5,
       "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": 0
     }
   ],
   "topRepos": [
-    {
-      "name": "Kittikarn1752/rivetfolk-media",
-      "description": "Pictures for the page of the Minecraft mod Rivetfolk",
-      "stars": 0,
-      "language": "",
-      "url": "https://github.com/Kittikarn1752/rivetfolk-media"
-    },
     {
       "name": "Kittikarn1752/Kittikarn1752",
       "description": "Kittikarn's Event Horizon profile",
       "stars": 0,
       "language": "JavaScript",
       "url": "https://github.com/Kittikarn1752/Kittikarn1752"
+    },
+    {
+      "name": "Kittikarn1752/rivetfolk-media",
+      "description": "Pictures for the page of the Minecraft mod Rivetfolk",
+      "stars": 0,
+      "language": "",
+      "url": "https://github.com/Kittikarn1752/rivetfolk-media"
     },
     {
       "name": "Kittikarn1752/fitness-ai",
@@ -1942,6 +1912,20 @@
     }
   ],
   "events": [
+    {
+      "type": "PushEvent",
+      "repo": "Kittikarn1752/rivetfolk-media",
+      "title": "Pushed to main",
+      "url": "https://github.com/Kittikarn1752/rivetfolk-media/commit/a1213f6da3b0ab6c0b35b70e8103cc4cf5e5f060",
+      "createdAt": "2026-12-26T06:43:12Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "Kittikarn1752/rivetfolk-media",
+      "title": "Created branch main",
+      "url": "https://github.com/Kittikarn1752/rivetfolk-media/tree/main",
+      "createdAt": "2026-12-26T03:09:06Z"
+    },
     {
       "type": "PushEvent",
       "repo": "Kittikarn1752/fitness-ai",
