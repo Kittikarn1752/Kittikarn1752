@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:36:35Z",
+  "generatedAt": "2026-12-29T11:02:33Z",
   "user": {
     "login": "Kittikarn1752",
     "name": "Kittikarn",
@@ -1884,6 +1884,11 @@
       "date": "2026-12-28",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0,
+      "level": 0
     }
   ],
   "topRepos": [
@@ -1944,13 +1949,6 @@
       "title": "Pushed to main",
       "url": "https://github.com/Kittikarn1752/fitness-ai/commit/6cb283d3818cb485ef33bec4c713016066f58c17",
       "createdAt": "2026-11-28T14:55:33Z"
-    },
-    {
-      "type": "PublicEvent",
-      "repo": "Kittikarn1752/fitness-ai",
-      "title": "Made the repository public",
-      "url": "https://github.com/Kittikarn1752/fitness-ai",
-      "createdAt": "2026-11-24T08:15:14Z"
     }
   ]
 }
