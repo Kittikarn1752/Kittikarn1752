@@ -43,7 +43,7 @@ Student learning to code by building games and websites, now digging into AI and
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/telemetry-mobile.svg">
-  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 107 contributions in the last year, 98 commits in the last year, 4 issues, 6 public repos, 5 days longest streak. Synced 2026-12-29 11:02 UTC.">
+  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 108 contributions in the last year, 99 commits in the last year, 4 issues, 6 public repos, 1 day current streak, 5 days longest streak. Synced 2026-12-30 10:48 UTC.">
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg">
@@ -51,7 +51,7 @@ Student learning to code by building games and websites, now digging into AI and
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/galaxy/galaxy-mobile.svg">
-  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 107 contributions in the last year · longest streak 5 days">
+  <img src="assets/galaxy/galaxy.svg" width="100%" alt="Contribution galaxy: 108 contributions in the last year · longest streak 5 days">
 </picture></p>
 
 <picture>
