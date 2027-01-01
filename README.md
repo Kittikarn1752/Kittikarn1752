@@ -43,7 +43,7 @@ Student learning to code by building games and websites, now digging into AI and
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/telemetry-mobile.svg">
-  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 108 contributions in the last year, 99 commits in the last year, 4 issues, 6 public repos, 5 days longest streak. Synced 2026-12-31 10:59 UTC.">
+  <img src="assets/stats/telemetry.svg" width="100%" alt="Observatory: 108 contributions in the last year, 99 commits in the last year, 4 issues, 6 public repos, 5 days longest streak. Synced 2027-01-01 11:09 UTC.">
 </picture></p>
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/stats/languages-mobile.svg">
@@ -110,4 +110,4 @@ Student learning to code by building games and websites, now digging into AI and
   <a href="https://www.youtube.com/@NETDEEDEE"><img src="assets/ui/btn-youtube.svg" height="44" alt="YouTube"></a>
 </p>
 
-<p align="center"><img src="assets/ui/footer.svg" width="100%" alt="Built in orbit · 2026"></p>
+<p align="center"><img src="assets/ui/footer.svg" width="100%" alt="Built in orbit · 2027"></p>
